@@ -1,6 +1,10 @@
 @import url('https://fonts.googleapis.com/css2?family=Limelight&display=swap');
 
 
+ main{
+  justify-content: center;
+}
+
 ship-data{
   display: block;
   position: relative;
@@ -51,7 +55,7 @@ h1, h2{
   z-index: 2;
   margin-bottom: 5px;
   width: max-content;
-  justify-self: center;
+  margin: auto;
 }
 
 h1{
