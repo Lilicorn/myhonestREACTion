@@ -1,19 +1,23 @@
 
-function ZeldaCard({character}) {
+export default function ZeldaCard(props, {character}) {
+    // props = komponens attributumai
+    // "const character = props.character"
+    // ezt roviditi le a "{character}"
+    // vagy akar a "const {character} = props"
 
-    return (
-        <zeldacard-div>
+    return ( // erosen ajanlott elnevezni a main wrappert 
+            // mert igy ismered fel devtoolsban a komponenst!!
+            //   vvv     nem lehet uaz mitn a fgv nev!!!!!!!!!!!!!!!!!!!!!!
+        <zeldacard-div> 
             <h3>{ character.name }</h3>
-            <span class="title">{ character.name }</span>
+            <span className="title">{ character.role }</span>
             <img src={`/img/${character.img}`} alt="{{name}}" />
             <div class="info">
-                <label>Faj</label><span class="value">{ character.name }</span>
-                <label>Megjelent</label><span class="value">{ character.name }</span>
-                <label>Fegyver</label><span class="value">{ character.name }</span>
-                <label>Otthon</label><span class="value">{ character.name }</span>
+                <label>Faj</label><span className="value">{ character.race }</span>
+                <label>Megjelent</label><span className="value">{ character.appeared }</span>
+                <label>Fegyver</label><span className="value">{ character.weapon }</span>
+                <label>Otthon</label><span className="value">{ character.location }</span>
             </div>
         </zeldacard-div>
     )
 }
-
-export default ZeldaCard

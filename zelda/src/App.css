@@ -1,0 +1,28 @@
+main{
+    display: flex;
+    flex-flow: row wrap;
+}
+
+zeldacard-div{
+    
+    display: flex;
+    margin: 20px;
+    flex-direction: column;
+    border: 3px dashed;
+    padding: 20px;
+    width: max-content;
+}
+
+zeldacard-div img{
+    max-width: 200px;
+}
+
+zeldacard-div .info{
+    color: blue;
+    display: grid;
+    grid-template-columns: auto auto;
+}
+zeldacard-div .value{
+    color: black;
+    font-style: italic;
+}
