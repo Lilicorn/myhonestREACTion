@@ -1,0 +1,2 @@
+1. Hozz létre Vite segítségével egy React projektet Zelda néven.
+

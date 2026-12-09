@@ -1,0 +1,74 @@
+[
+  {
+    "name": "Link",
+    "appeared": 1986,
+    "role": "Hero",
+    "race": "Hylian",
+    "weapon": "Master Sword",
+    "location": "Hyrule",
+    "img": "link.jpg"
+  },
+  {
+    "name": "Princess Zelda",
+    "appeared": 1986,
+    "role": "Princess",
+    "race": "Hylian",
+    "weapon": "Light Magic",
+    "location": "Hyrule Castle",
+    "img": "zelda.jpg"
+  },
+  {
+    "name": "Ganondorf",
+    "appeared": 1986,
+    "role": "King of Evil",
+    "race": "Gerudo",
+    "weapon": "Dark Magic",
+    "location": "Gerudo Desert",
+    "img": "ganondorf.jpg"
+  },
+  {
+    "name": "Impa",
+    "appeared": 1986,
+    "role": "Guardian",
+    "race": "Sheikah",
+    "weapon": "Sheikah Techniques",
+    "location": "Kakariko Village",
+    "img": "impa.jpg"
+  },
+  {
+    "name": "Tingle",
+    "appeared": 2000,
+    "role": "Cartographer",
+    "race": "Human",
+    "weapon": "Tingle Bombs",
+    "location": "Termina",
+    "img": "tingle.jpg"
+  },
+  {
+    "name": "Midna",
+    "appeared": 2006,
+    "role": "Princess",
+    "race": "Twili",
+    "weapon": "Shadow Magic",
+    "location": "Twilight Realm",
+    "img": "midna.jpg"
+  },
+  {
+    "name": "Darunia",
+    "appeared": 1998,
+    "role": "Goron Chief",
+    "race": "Goron",
+    "weapon": "Strength",
+    "location": "Death Mountain",
+    "img": "darunia.jpg"
+  },
+  {
+    "name": "Mipha",
+    "appeared": 2017,
+    "role": "Champion",
+    "race": "Zora",
+    "weapon": "Lightscale Trident",
+    "location": "Zora's Domain",
+    "img": "mipha.jpg"
+  }
+]
