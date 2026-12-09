@@ -10,13 +10,14 @@ import ZeldaCard from './zeldacard' // fgv nev
 function App() {
 
   const [data, setData] = useState([]);
+  const [searchvalue, newSearchValue] = useState('');
 
-  
+
   useEffect(
     () => {
       fetch('zelda.json')
         .then(resp => {
-          if (!resp.ok) 
+          if (!resp.ok)
             throw new Error(resp.statusText.toLowerCase());
           return resp.json();
         }
@@ -27,6 +28,12 @@ function App() {
         .catch(err => console.error('catch', err));
     },
     []
+  )
+  useEffect(
+    () => {
+
+    },
+    [searchvalue]
   )
 
   /*
@@ -43,15 +50,25 @@ function App() {
 
   return (
     <>
-    <main>
+      <form>
+        <label htmlFor='search'></label>
+        <input type='search' name='search' id='search' 
+        value={searchvalue} 
+        onInput={event => newSearchValue(event.target.value)}/>
+      </form>
+      <main>
         {
-          data.map((d, ix) => {
-          //console.log(d)
-          return (<ZeldaCard character={d} key={ix}/>)
+
+
+          data
+          .filter(d => d.name.toLowerCase().includes(searchvalue.toLowerCase()))
+          .map((d, ix) => {
+            //console.log(d)
+            return (<ZeldaCard character={d} key={ix} />)
           })
-          
+
         }
-</main>
+      </main>
     </>
   )
 }
