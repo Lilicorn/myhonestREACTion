@@ -1,3 +1,18 @@
 h1{
   font-size: 3rem;
 }
+
+main{
+  display: flex;
+  flex-flow: row wrap;
+}
+
+main{
+  display: grid;
+  grid-template: auto auto auto auto/1fr 1fr;
+  margin: 5px;
+}
+
+main>input:nth-child(1){
+  grid-column: span 2;
+}
