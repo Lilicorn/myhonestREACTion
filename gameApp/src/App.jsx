@@ -1,6 +1,5 @@
 import { useEffect, useState } from 'react'
 import './App.css'
-import Videogame from './videogame'
 import RowEdit from './rowweditor'
 
 const apiUrl = "https://localhost:44321/api"

@@ -20,9 +20,14 @@ export default function RowEdit({ data }) {
 
                 <button onClick={() => { 
                     let obj = allData;
-                    if (obj.title != title) {
-                        obj.title = title;
-                    }
+                    obj = { 
+        title: title, 
+        ageRating: ageRating, 
+        genre: genre 
+    };
+
+    // Elmentjük a komponens saját state-jébe
+    setData(obj);
                     }}>save</button>
                 <button onClick={() => { }}>delete</button>
            
