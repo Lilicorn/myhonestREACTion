@@ -1,4 +1,5 @@
 import './App.css'
+import { NavLink } from "react-router";
 
 
 function App() {
@@ -8,7 +9,9 @@ function App() {
     <>
     <h1>szia</h1>
     <main>
-
+      <NavLink to={`brawler/${cucli}`}>
+      </NavLink>
+      <Outlet />
     </main>
     </>
   )

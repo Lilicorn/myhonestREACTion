@@ -9,6 +9,5 @@ export default function BrawlerScreen(){
 
     return
     <bs-div>
-        <h1>anyád</h1>
-    </bs-div>
+<h1>szia brawler: {brawlerid}</h1>    </bs-div>
 }
