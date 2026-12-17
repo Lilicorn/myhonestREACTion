@@ -11,8 +11,9 @@ createRoot(document.getElementById('root')).render(
     <BrowserRouter>
       <Routes>
         <Route path="/" element={<App />}>
-          <Route path="brawler/:brawlerid" element={<BrawlerScreen />} />
         </Route>
+
+          <Route path="brawler/:brawlerid" element={<BrawlerScreen />} />
       </Routes>
     </BrowserRouter>
   </StrictMode>
