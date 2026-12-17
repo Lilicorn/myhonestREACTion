@@ -35,15 +35,38 @@ export default function BrawlerScreen() {
 if (!chosenbrawler) { // igen ez kotelezo!! enelkul errort dob!!
     return (
       <div>
-        <p>loading</p>
+         <img src="/loading.svg"></img>
       </div>
     );
   }
 
   return (
     <bs-div>
-      <NavLink to="/"> &lt; </NavLink> 
+      <NavLink className="back-button" to="/"> &lt; </NavLink> 
+      
+<aside className="description" style={{backgroundColor:"hotpink"}}>
+  <div className="h1" style={{ backgroundColor: `${chosenbrawler.Rarity}`}}>
+        
+    <h1>{chosenbrawler.Name}</h1>
+    <p>{chosenbrawler.Type}</p>
+  </div>
+  <p>desc goes here h djfks</p>
+</aside>
 
-      <h1>chosen brawler: {chosenbrawler.Name}</h1>
-     </bs-div>)
+      <img src={`/fullbodies/${chosenbrawler.Name}_Skin-Default.webp`}></img>
+
+<aside className="aside" style={{backgroundColor:"hotpink"}}>
+  <img src="/loading.svg" height="100"></img>
+  <div className="stats">
+    
+    <p>{chosenbrawler.Health}</p>
+    <p>{chosenbrawler.Speed}</p>
+    <p>{chosenbrawler.Popularity}</p>
+  </div>
+  </aside>     
+
+<button> select</button>
+<input type="checkbox"></input>
+     </bs-div>
+     )
 }

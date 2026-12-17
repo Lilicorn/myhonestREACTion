@@ -1,6 +1,7 @@
 import './App.css'
 import { NavLink } from "react-router";
 import { useEffect, useState } from 'react';
+import Icon from './icon'
 
 
 function App() {
@@ -26,18 +27,11 @@ function App() {
 
   return (
     <>
-    <h1>szia</h1>
     <main>
       {
         brawlerlist.map(b => (
         <NavLink key={b.ID} state={{brawler : b}} to={`brawler/${b.ID}`}>
-      <div className='icon-main'>
-        <div className='icon'>
-
-        </div>
-        <p>{b.Name}</p>
-          
-      </div>
+      <Icon key = {b.ID} brawler = {b}/>
       </NavLink>
       ))
       }

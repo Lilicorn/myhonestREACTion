@@ -6,7 +6,8 @@
     "Speed": 720,
     "Weapon": "Shotgun",
     "Health": 2800,
-    "Popularity": 80
+    "Popularity": 80,
+    "Rarity": "#94d7f4"
   },
   {
     "ID": 2,
@@ -15,7 +16,8 @@
     "Speed": 800,
     "Weapon": "Pistols",
     "Health": 2400,
-    "Popularity": 75
+    "Popularity": 75,
+    "Rarity": "#2edd1c"
   },
   {
     "ID": 3,
@@ -24,7 +26,8 @@
     "Speed": 600,
     "Weapon": "Shotgun",
     "Health": 6000,
-    "Popularity": 85
+    "Popularity": 85,
+    "Rarity": "#2edd1c"
   },
   {
     "ID": 4,
@@ -33,7 +36,8 @@
     "Speed": 720,
     "Weapon": "Shooter",
     "Health": 3200,
-    "Popularity": 70
+    "Popularity": 70,
+    "Rarity": "#0087fa"
   },
   {
     "ID": 5,
@@ -42,7 +46,8 @@
     "Speed": 780,
     "Weapon": "Rocket Launcher",
     "Health": 2400,
-    "Popularity": 78
+    "Popularity": 78,
+    "Rarity": "#2edd1c"
   },
   {
     "ID": 6,
@@ -51,7 +56,8 @@
     "Speed": 760,
     "Weapon": "Shotgun",
     "Health": 4000,
-    "Popularity": 70
+    "Popularity": 70,
+    "Rarity": "#0087fa"
   },
   {
     "ID": 7,
@@ -60,7 +66,8 @@
     "Speed": 740,
     "Weapon": "Guitar",
     "Health": 3500,
-    "Popularity": 72
+    "Popularity": 72,
+    "Rarity": "#2edd1c"
   },
   {
     "ID": 8,
@@ -69,7 +76,8 @@
     "Speed": 720,
     "Weapon": "Bouncy Bullets",
     "Health": 2600,
-    "Popularity": 65
+    "Popularity": 65,
+    "Rarity": "#0087fa"
   },
   {
     "ID": 9,
@@ -78,7 +86,8 @@
     "Speed": 720,
     "Weapon": "Baseball Bat",
     "Health": 4000,
-    "Popularity": 68
+    "Popularity": 68,
+    "Rarity": "#b116ed"
   },
   {
     "ID": 10,
@@ -87,7 +96,8 @@
     "Speed": 740,
     "Weapon": "Spray",
     "Health": 3000,
-    "Popularity": 80
+    "Popularity": 80,
+    "Rarity": "#b116ed"
   },
   {
     "ID": 11,
@@ -96,7 +106,8 @@
     "Speed": 750,
     "Weapon": "Bear",
     "Health": 3800,
-    "Popularity": 76
+    "Popularity": 76,
+    "Rarity": "#2edd1c"
   },
   {
     "ID": 12,
@@ -105,7 +116,8 @@
     "Speed": 600,
     "Weapon": "Hammer",
     "Health": 5000,
-    "Popularity": 67
+    "Popularity": 67,
+    "Rarity": "#b116ed"
   },
   {
     "ID": 13,
@@ -114,7 +126,8 @@
     "Speed": 720,
     "Weapon": "Gatling Gun",
     "Health": 4200,
-    "Popularity": 69
+    "Popularity": 69,
+    "Rarity": "#b116ed"
   },
   {
     "ID": 14,
@@ -123,7 +136,8 @@
     "Speed": 720,
     "Weapon": "Bottles",
     "Health": 2800,
-    "Popularity": 66
+    "Popularity": 66,
+    "Rarity": "#2edd1c"
   },
   {
     "ID": 16,
@@ -132,7 +146,8 @@
     "Speed": 800,
     "Weapon": "Revolver",
     "Health": 2800,
-    "Popularity": 90
+    "Popularity": 90,
+    "Rarity": "#f8c820"
   },
   {
     "ID": 17,
@@ -141,7 +156,8 @@
     "Speed": 720,
     "Weapon": "Cactus",
     "Health": 2400,
-    "Popularity": 88
+    "Popularity": 88,
+    "Rarity": "#f8c820"
   },
   {
     "ID": 18,
@@ -150,7 +166,8 @@
     "Speed": 800,
     "Weapon": "Poisoned Daggers",
     "Health": 2400,
-    "Popularity": 85
+    "Popularity": 85,
+    "Rarity": "#f8c820"
   },
   {
     "ID": 19,
@@ -159,6 +176,7 @@
     "Speed": 720,
     "Weapon": "Laser",
     "Health": 3200,
-    "Popularity": 73
+    "Popularity": 73,
+    "Rarity": "#f8c820"
   }
 ]
