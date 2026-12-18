@@ -50,7 +50,7 @@ export default function BrawlerScreen() {
         <div className="h1" style={{ backgroundColor: `${chosenbrawler.Rarity}` }}>
 
           <h1>{chosenbrawler.Name}</h1>
-          <p>{chosenbrawler.Type}</p>
+          <p>{chosenbrawler.Class}</p>
         </div>
         <p>{chosenbrawler.Description}</p>
       </aside>
