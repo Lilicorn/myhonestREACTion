@@ -16,6 +16,21 @@
   },
   {
     "ID": 2,
+    "Name": "Nita",
+    "Class": "Damage Dealer",
+    "Speed": 750,
+    "Weapon": "Shockwave + Bear",
+    "Health": 4200,
+    "Damage": {
+      "times": "",
+      "raw": 960
+    },
+    "Popularity": 76,
+    "Rarity": "#2edd1c",
+    "Description": "Nita is a ferocious child who never backs down from a fight! The teddy bear on her head serves as a warning to others: don't poke the bear."
+  },
+  {
+    "ID": 3,
     "Name": "Colt",
     "Class": "Damage Dealer",
     "Speed": 750,
@@ -30,7 +45,7 @@
     "Description": "Colt is the star attraction at Starr Park! His good looks, charisma and gun twirling tricks win over any audience, except maybe Shelly."
   },
   {
-    "ID": 3,
+    "ID": 4,
     "Name": "Bull",
     "Class": "Tank",
     "Speed": 800,
@@ -45,24 +60,9 @@
     "Description": "Bull isn't as carefree as he was in his youth, but just because his rowdy days are behind him doesn't mean he won't still crush someone who's asking for it."
   },
   {
-    "ID": 4,
-    "Name": "Jessie",
-    "Class": "Controller",
-    "Speed": 750,
-    "Weapon": "Shock Rifle",
-    "Health": 3300,
-    "Damage": {
-      "times": "",
-      "raw": 1060
-    },
-    "Popularity": 70,
-    "Rarity": "#0087fa",
-    "Description": "Jessie is a prodigy who builds guns and gadgets from parts she finds in the junkyard. Maybe one day her mother Pam will see she can fend for herself!"
-  },
-  {
     "ID": 5,
     "Name": "Brock",
-    "Class": "Damage Dealer",
+    "Class": "Marksman",
     "Speed": 750,
     "Weapon": "Rocket Launcher",
     "Health": 3000,
@@ -76,18 +76,18 @@
   },
   {
     "ID": 6,
-    "Name": "Darryl",
-    "Class": "Tank",
-    "Speed": 800,
-    "Weapon": "Double-Barrel Shotguns",
-    "Health": 5500,
+    "Name": "Barley",
+    "Class": "Artillery",
+    "Speed": 750,
+    "Weapon": "Bottles",
+    "Health": 2700,
     "Damage": {
-      "times": "10 x",
-      "raw": 240
+      "times": "",
+      "raw": 800
     },
-    "Popularity": 70,
-    "Rarity": "#0087fa",
-    "Description": "Darryl put on the pirate captain's hat in a bid to avoid work, but now he's forced to defend his ship! Who knew being in charge took actual effort?"
+    "Popularity": 66,
+    "Rarity": "#2edd1c",
+    "Description": "A bartending robot designed to mix drinks and banter with patrons, Barley also makes sure to keep his bar clean, to the detriment of anyone who makes a mess."
   },
   {
     "ID": 7,
@@ -106,186 +106,36 @@
   },
   {
     "ID": 8,
-    "Name": "Rico",
-    "Class": "Damage Dealer",
-    "Speed": 750,
-    "Weapon": "Bouncy Balls",
-    "Health": 3000,
+    "Name": "El Primo",
+    "Class": "Tank",
+    "Speed": 800,
+    "Weapon": "Pure strength and aura idfk brah",
+    "Health": 6500,
     "Damage": {
-      "times": "5 x",
-      "raw": 300
+      "times": "4 x",
+      "raw": 380
     },
-    "Popularity": 65,
-    "Rarity": "#0087fa",
-    "Description": "Rico is definitely a real space bounty hunter who tracks down the galaxy's most wanted criminals, not a gumball machine pretending to be cool."
+    "Popularity": 69,
+    "Rarity": "#2edd1c",
+    "Description": "El Primo is always in the spotlight and that's right where he wants to be! There's no audience he can't win over, except maybe his fellow performers..."
   },
   {
     "ID": 9,
-    "Name": "Bibi",
-    "Class": "Tank",
-    "Speed": 855,
-    "Weapon": "Baseball Bat",
-    "Health": 5000,
+    "Name": "Jessie",
+    "Class": "Controller",
+    "Speed": 750,
+    "Weapon": "Shock Rifle",
+    "Health": 3300,
     "Damage": {
       "times": "",
-      "raw": 1400
+      "raw": 1060
     },
-    "Popularity": 68,
-    "Rarity": "#b116ed",
-    "Description": "Bibi is a tough punk with a baseball bat and an attitude to match. She's a bit of a nerd too, but she'd never show it. She's got an image to maintain!"
+    "Popularity": 70,
+    "Rarity": "#0087fa",
+    "Description": "Jessie is a prodigy who builds guns and gadgets from parts she finds in the junkyard. Maybe one day her mother Pam will see she can fend for herself!"
   },
   {
     "ID": 10,
-    "Name": "Emz",
-    "Class": "Controller",
-    "Speed": 750,
-    "Weapon": "Spray",
-    "Health": 3900,
-    "Damage": {
-      "times": "3 x",
-      "raw": 560
-    },
-    "Popularity": 80,
-    "Rarity": "#b116ed",
-    "Description": "Emz supposedly works for her uncle Mortis at the mortuary, but she rarely makes an appearance there. She's too busy hawking her hairspray brand online."
-  },
-  {
-    "ID": 11,
-    "Name": "Nita",
-    "Class": "Damage Dealer",
-    "Speed": 750,
-    "Weapon": "Shockwave + Bear",
-    "Health": 4200,
-    "Damage": {
-      "times": "",
-      "raw": 960
-    },
-    "Popularity": 76,
-    "Rarity": "#2edd1c",
-    "Description": "Nita is a ferocious child who never backs down from a fight! The teddy bear on her head serves as a warning to others: don't poke the bear."
-  },
-  {
-    "ID": 12,
-    "Name": "Frank",
-    "Class": "Tank",
-    "Speed": 800,
-    "Weapon": "Hammer",
-    "Health": 6800,
-    "Damage": {
-      "times": "",
-      "raw": 1160
-    },
-    "Popularity": 67,
-    "Rarity": "#b116ed",
-    "Description": "Frank is a good-natured giant who helps out at the mortuary by day and spins tunes at the Club by night. He doesn't get a lot of sleep, and it shows."
-  },
-  {
-    "ID": 13,
-    "Name": "Pam",
-    "Class": "Support",
-    "Speed": 750,
-    "Weapon": "Scrap Metal",
-    "Health": 5000,
-    "Damage": {
-      "times": "9 x",
-      "raw": 300
-    },
-    "Popularity": 69,
-    "Rarity": "#b116ed",
-    "Description": "Pam handles an enormous workload at the junkyard and always gets it done! It's just a shame it keeps her away from her daughter, Jessie..."
-  },
-  {
-    "ID": 14,
-    "Name": "Barley",
-    "Class": "Artillery",
-    "Speed": 750,
-    "Weapon": "Bottles",
-    "Health": 2700,
-    "Damage": {
-      "times": "",
-      "raw": 800
-    },
-    "Popularity": 66,
-    "Rarity": "#2edd1c",
-    "Description": "A bartending robot designed to mix drinks and banter with patrons, Barley also makes sure to keep his bar clean, to the detriment of anyone who makes a mess."
-  },
-  {
-    "ID": 16,
-    "Name": "Leon",
-    "Class": "Assassin",
-    "Speed": 855,
-    "Weapon": "Shurikens",
-    "Health": 3300,
-    "Damage": {
-      "times": "4 x",
-      "raw": 480
-    },
-    "Popularity": 90,
-    "Rarity": "#f8c820",
-    "Description": "Since Leon doesn't like hanging with other people much, his ability to become invisible comes in handy. Only his little sister, Nita, seems to get through to him."
-  },
-  {
-    "ID": 17,
-    "Name": "Spike",
-    "Class": "Damage Dealer",
-    "Speed": 750,
-    "Weapon": "Cactus Grenade",
-    "Health": 3000,
-    "Damage": {
-      "times": "6 x",
-      "raw": 540
-    },
-    "Popularity": 88,
-    "Rarity": "#f8c820",
-    "Description": "Most people think Spike is Colt and Shelly's cute sidekick at the Ranger Ranch. Nobody could begin to guess the depths of his trauma."
-  },
-  {
-    "ID": 18,
-    "Name": "Crow",
-    "Class": "Assassin",
-    "Speed": 855,
-    "Weapon": "Poisoned Daggers",
-    "Health": 2800,
-    "Damage": {
-      "times": "3 x",
-      "raw": 320
-    },
-    "Popularity": 85,
-    "Rarity": "#f8c820",
-    "Description": "Crow trusts no one and keeps to himself. The most anyone knows about him is that he's often found at the diner, hanging out with Bull and Bibi."
-  },
-  {
-    "ID": 19,
-    "Name": "Surge",
-    "Class": "Damage Dealer",
-    "Speed": 705,
-    "Weapon": "Juice",
-    "Health": 3300,
-    "Damage": {
-      "times": "",
-      "raw": 1180
-    },
-    "Popularity": 73,
-    "Rarity": "#f8c820",
-    "Description": "Surge is a souped-up soda fountain, always ready to get the party started! He's got the beats, the moves, and an endless supply of energy drinks."
-  },
-  {
-    "ID": 20,
-    "Name": "8-Bit",
-    "Class": "Damage Dealer",
-    "Speed": 600,
-    "Weapon": "Laser",
-    "Health": 5200,
-    "Damage": {
-      "times": "6 x",
-      "raw": 340
-    },
-    "Popularity": 73,
-    "Rarity": "#0087fa",
-    "Description": "An arcade game famous for its brutal difficulty, 8-Bit always hated its players. Now that it's missing one of its guns, it's angrier than ever before."
-  },
-  {
-    "ID": 21,
     "Name": "Dynamike",
     "Class": "Artillery",
     "Speed": 800,
@@ -300,7 +150,157 @@
     "Description": "Dynamike is an old miner and prospector who's become obsessed with explosions. Nothing makes him happier than a big boom!"
   },
   {
-    "ID": 22,
+    "ID": 11,
+    "Name": "Rico",
+    "Class": "Damage Dealer",
+    "Speed": 750,
+    "Weapon": "Bouncy Balls",
+    "Health": 3000,
+    "Damage": {
+      "times": "5 x",
+      "raw": 300
+    },
+    "Popularity": 65,
+    "Rarity": "#0087fa",
+    "Description": "Rico is definitely a real space bounty hunter who tracks down the galaxy's most wanted criminals, not a gumball machine pretending to be cool."
+  },
+  {
+    "ID": 12,
+    "Name": "Darryl",
+    "Class": "Tank",
+    "Speed": 800,
+    "Weapon": "Double-Barrel Shotguns",
+    "Health": 5500,
+    "Damage": {
+      "times": "10 x",
+      "raw": 240
+    },
+    "Popularity": 70,
+    "Rarity": "#0087fa",
+    "Description": "Darryl put on the pirate captain's hat in a bid to avoid work, but now he's forced to defend his ship! Who knew being in charge took actual effort?"
+  },
+  {
+    "ID": 13,
+    "Name": "Penny",
+    "Class": "Controller",
+    "Speed": 750,
+    "Weapon": "Money Bag",
+    "Health": 3500,
+    "Damage": {
+      "times": "",
+      "raw": 980
+    },
+    "Popularity": 61,
+    "Rarity": "#0087fa",
+    "Description": "Penny doesn't care about studying old maps or puzzling over sea shanty riddles. She's a pirate so she can blow stuff up and grab whatever she wants!"
+  },
+  {
+    "ID": 14,
+    "Name": "8-Bit",
+    "Class": "Damage Dealer",
+    "Speed": 600,
+    "Weapon": "Laser",
+    "Health": 5200,
+    "Damage": {
+      "times": "6 x",
+      "raw": 340
+    },
+    "Popularity": 73,
+    "Rarity": "#0087fa",
+    "Description": "An arcade game famous for its brutal difficulty, 8-Bit always hated its players. Now that it's missing one of its guns, it's angrier than ever before."
+  },
+  {
+    "ID": 15,
+    "Name": "Piper",
+    "Class": "Marksman",
+    "Speed": 750,
+    "Weapon": "Umbrella Sniper",
+    "Health": 2800,
+    "Damage": {
+      "times": "",
+      "raw": 1800
+    },
+    "Popularity": 70,
+    "Rarity": "#b116ed",
+    "Description": "Piper wants nothing more than to be the local village baker who hands out pies, cookies and other sweet treats! Just don't ask about her past."
+  },
+  {
+    "ID": 16,
+    "Name": "Pam",
+    "Class": "Support",
+    "Speed": 750,
+    "Weapon": "Scrap Metal",
+    "Health": 5000,
+    "Damage": {
+      "times": "9 x",
+      "raw": 300
+    },
+    "Popularity": 69,
+    "Rarity": "#b116ed",
+    "Description": "Pam handles an enormous workload at the junkyard and always gets it done! It's just a shame it keeps her away from her daughter, Jessie..."
+  },
+  {
+    "ID": 17,
+    "Name": "Frank",
+    "Class": "Tank",
+    "Speed": 800,
+    "Weapon": "Hammer",
+    "Health": 6800,
+    "Damage": {
+      "times": "",
+      "raw": 1160
+    },
+    "Popularity": 67,
+    "Rarity": "#b116ed",
+    "Description": "Frank is a good-natured giant who helps out at the mortuary by day and spins tunes at the Club by night. He doesn't get a lot of sleep, and it shows."
+  },
+  {
+    "ID": 18,
+    "Name": "Bibi",
+    "Class": "Tank",
+    "Speed": 855,
+    "Weapon": "Baseball Bat",
+    "Health": 5000,
+    "Damage": {
+      "times": "",
+      "raw": 1400
+    },
+    "Popularity": 68,
+    "Rarity": "#b116ed",
+    "Description": "Bibi is a tough punk with a baseball bat and an attitude to match. She's a bit of a nerd too, but she'd never show it. She's got an image to maintain!"
+  },
+  {
+    "ID": 19,
+    "Name": "Emz",
+    "Class": "Controller",
+    "Speed": 750,
+    "Weapon": "Spray",
+    "Health": 3900,
+    "Damage": {
+      "times": "3 x",
+      "raw": 560
+    },
+    "Popularity": 80,
+    "Rarity": "#b116ed",
+    "Description": "Emz supposedly works for her uncle Mortis at the mortuary, but she rarely makes an appearance there. She's too busy hawking her hairspray brand online."
+  },
+  {
+    "ID": 20,
+    "Name": "Edgar",
+    "Class": "Assassin",
+    "Speed": 855,
+    "Weapon": "Scarf Punch",
+    "Health": 3700,
+    "Damage": {
+      "times": "2 x",
+      "raw": 540
+    },
+    "Popularity": 100,
+    "Rarity": "#b116ed",
+    "Description": "Edgar believes nobody understands him. Certainly not his mom, who thinks he's going through a phase. Only he knows the darkness in his soul is eternaL."
+  },
+  {
+    "ID": 21,
     "Name": "Mortis",
     "Class": "Assassin",
     "Speed": 855,
@@ -315,18 +315,183 @@
     "Description": "Mortis had grand designs built around being a mortician and a vampire, but the fact that nobody is dying at Starr Park has put a huge damper on his plans."
   },
   {
-    "ID": 23,
-    "Name": "Edgar",
-    "Class": "Assassin",
-    "Speed": 855,
-    "Weapon": "Scarf Punch",
-    "Health": 3700,
+    "ID": 22,
+    "Name": "Tara",
+    "Class": "Damage Dealer",
+    "Speed": 750,
+    "Weapon": "Tarot Cards",
+    "Health": 3300,
     "Damage": {
-      "times": "2 x",
+      "times": "3 x",
+      "raw": 800
+    },
+    "Popularity": 65,
+    "Rarity": "#ef4140",
+    "Description": "Tara has seen in the cards that great difficulties lie ahead! But don't despair... she has a terrific selection of magical trinkets for sale to help with that."
+  },
+  {
+    "ID": 23,
+    "Name": "Gene",
+    "Class": "Controller",
+    "Speed": 750,
+    "Weapon": "Magic Lamp",
+    "Health": 3800,
+    "Damage": {
+      "times": "",
+      "raw": 1000
+    },
+    "Popularity": 63,
+    "Rarity": "#ef4140",
+    "Description": "Most people look at Gene and see a funny little guy in a costume. What they don't see is that his personality is split between his body and his teapot."
+  },
+  {
+    "ID": 24,
+    "Name": "Max",
+    "Class": "Support",
+    "Speed": 855,
+    "Weapon": "Lightning",
+    "Health": 3500,
+    "Damage": {
+      "times": "4 x",
+      "raw": 320
+    },
+    "Popularity": 70,
+    "Rarity": "#ef4140",
+    "Description": "Fuelled by energy drinks, Max speeds to the scene whenever someone needs help. She never sticks around long enough to do much... but she sure is fast!"
+  },
+  {
+    "ID": 25,
+    "Name": "Fang",
+    "Class": "Assassin",
+    "Speed": 800,
+    "Weapon": "Shoes",
+    "Health": 4800,
+    "Damage": {
+      "times": "",
+      "raw": 1360
+    },
+    "Popularity": 87,
+    "Rarity": "#ef4140",
+    "Description": "Fang has absorbed so many kung-fu movies he practically lives in one. He's confident, charming, and never uses his hands if he can kick instead!"
+  },
+  {
+    "ID": 26,
+    "Name": "Buster",
+    "Class": "Tank",
+    "Speed": 800,
+    "Weapon": "Camera",
+    "Health": 5000,
+    "Damage": {
+      "times": "",
+      "raw": 1380
+    },
+    "Popularity": 44,
+    "Rarity": "#ef4140",
+    "Description": "Buster took a film projector from the movie theater where he works so he can play around with it like a prop. It's dangerous and highly unprofessional!"
+  },
+  {
+    "ID": 27,
+    "Name": "Melodie",
+    "Class": "Assassin",
+    "Speed": 750,
+    "Weapon": "Music Notes",
+    "Health": 4000,
+    "Damage": {
+      "times": "",
+      "raw": 500
+    },
+    "Popularity": 89,
+    "Rarity": "#ef4140",
+    "Description": "When it comes to Karaoke, Melodie shows no mercy. Armed with her kawaii looks and devilish set of pipes, she never fails to steal the limelight."
+  },
+  {
+    "ID": 28,
+    "Name": "Spike",
+    "Class": "Damage Dealer",
+    "Speed": 750,
+    "Weapon": "Cactus Grenade",
+    "Health": 3000,
+    "Damage": {
+      "times": "6 x",
       "raw": 540
     },
-    "Popularity": 100,
-    "Rarity": "#b116ed",
-    "Description": "Mortis had grand designs built around being a mortician and a vampire, but the fact that nobody is dying at Starr Park has put a huge damper on his plans."
+    "Popularity": 88,
+    "Rarity": "#f8c820",
+    "Description": "Most people think Spike is Colt and Shelly's cute sidekick at the Ranger Ranch. Nobody could begin to guess the depths of his trauma."
+  },
+  {
+    "ID": 29,
+    "Name": "Crow",
+    "Class": "Assassin",
+    "Speed": 855,
+    "Weapon": "Poisoned Daggers",
+    "Health": 2800,
+    "Damage": {
+      "times": "3 x",
+      "raw": 320
+    },
+    "Popularity": 85,
+    "Rarity": "#f8c820",
+    "Description": "Crow trusts no one and keeps to himself. The most anyone knows about him is that he's often found at the diner, hanging out with Bull and Bibi."
+  },
+  {
+    "ID": 30,
+    "Name": "Leon",
+    "Class": "Assassin",
+    "Speed": 855,
+    "Weapon": "Shurikens",
+    "Health": 3300,
+    "Damage": {
+      "times": "4 x",
+      "raw": 480
+    },
+    "Popularity": 90,
+    "Rarity": "#f8c820",
+    "Description": "Since Leon doesn't like hanging with other people much, his ability to become invisible comes in handy. Only his little sister, Nita, seems to get through to him."
+  },
+  {
+    "ID": 31,
+    "Name": "Surge",
+    "Class": "Damage Dealer",
+    "Speed": 705,
+    "Weapon": "Juice",
+    "Health": 3300,
+    "Damage": {
+      "times": "",
+      "raw": 1180
+    },
+    "Popularity": 73,
+    "Rarity": "#f8c820",
+    "Description": "Surge is a souped-up soda fountain, always ready to get the party started! He's got the beats, the moves, and an endless supply of energy drinks."
+  },
+  {
+    "ID": 32,
+    "Name": "Chester",
+    "Class": "Damage Dealer",
+    "Speed": 800,
+    "Weapon": "Bells",
+    "Health": 3800,
+    "Damage": {
+      "times": "1-4 x",
+      "raw": 670
+    },
+    "Popularity": 73,
+    "Rarity": "#f8c820",
+    "Description": "Chester makes vicious fun of anyone in sight, trying to get under their skin. The more hate he gets, the better... especially if that hater is Mandy!"
+  },
+  {
+    "ID": 33,
+    "Name": "Kenji",
+    "Class": "Assassin",
+    "Speed": 855,
+    "Weapon": "Sword? idk",
+    "Health": 4000,
+    "Damage": {
+      "times": "",
+      "raw": 750
+    },
+    "Popularity": 92,
+    "Rarity": "#f8c820",
+    "Description": "This highly skilled sushi chef has a wholesome life running his restaurant in Starr Park, but it feels like he's trying to hide something from his past... though his sushi tastes so good, nobody cares!"
   }
 ]
