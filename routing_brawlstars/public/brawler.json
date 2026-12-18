@@ -259,7 +259,7 @@
     "Name": "Surge",
     "Class": "Damage Dealer",
     "Speed": 705,
-    "Weapon": "Laser",
+    "Weapon": "Juice",
     "Health": 3300,
     "Damage": {
       "times": "",
@@ -268,5 +268,65 @@
     "Popularity": 73,
     "Rarity": "#f8c820",
     "Description": "Surge is a souped-up soda fountain, always ready to get the party started! He's got the beats, the moves, and an endless supply of energy drinks."
+  },
+  {
+    "ID": 20,
+    "Name": "8-Bit",
+    "Class": "Damage Dealer",
+    "Speed": 600,
+    "Weapon": "Laser",
+    "Health": 5200,
+    "Damage": {
+      "times": "6 x",
+      "raw": 340
+    },
+    "Popularity": 73,
+    "Rarity": "#0087fa",
+    "Description": "An arcade game famous for its brutal difficulty, 8-Bit always hated its players. Now that it's missing one of its guns, it's angrier than ever before."
+  },
+  {
+    "ID": 21,
+    "Name": "Dynamike",
+    "Class": "Artillery",
+    "Speed": 800,
+    "Weapon": "Dynamite",
+    "Health": 3000,
+    "Damage": {
+      "times": "2 x",
+      "raw": 800
+    },
+    "Popularity": 87,
+    "Rarity": "#0087fa",
+    "Description": "Dynamike is an old miner and prospector who's become obsessed with explosions. Nothing makes him happier than a big boom!"
+  },
+  {
+    "ID": 22,
+    "Name": "Mortis",
+    "Class": "Assassin",
+    "Speed": 855,
+    "Weapon": "Shovel",
+    "Health": 4000,
+    "Damage": {
+      "times": "",
+      "raw": 1000
+    },
+    "Popularity": 97,
+    "Rarity": "#ef4140",
+    "Description": "Mortis had grand designs built around being a mortician and a vampire, but the fact that nobody is dying at Starr Park has put a huge damper on his plans."
+  },
+  {
+    "ID": 23,
+    "Name": "Edgar",
+    "Class": "Assassin",
+    "Speed": 855,
+    "Weapon": "Scarf Punch",
+    "Health": 3700,
+    "Damage": {
+      "times": "2 x",
+      "raw": 540
+    },
+    "Popularity": 100,
+    "Rarity": "#b116ed",
+    "Description": "Mortis had grand designs built around being a mortician and a vampire, but the fact that nobody is dying at Starr Park has put a huge damper on his plans."
   }
 ]

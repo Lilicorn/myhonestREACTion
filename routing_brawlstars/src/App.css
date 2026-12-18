@@ -1,6 +1,3 @@
-::root{
-  --loading: "routing_brawlstars\public\loading.svg";
-}
 
 icon-main {
   background-color: blues;
@@ -24,7 +21,7 @@ icon-main>img {
 
 .iconimage {
   background-color: #fd36d4;
-  background-image: url("routing_brawlstars\public\loading.svg");
+  background-image: url("/ui/loading.svg");
   background-size: contain;
   background-repeat: no-repeat;
   position: relative;
@@ -80,7 +77,11 @@ input[type="checkbox"] {
 }
 
 input[type=checkbox]::before {
-  content: "❤︎⁠";
+  content: "⁠";
+  background-image: url('/ui/notfavourite.png');
+  background-size: contain;
+  background-position: center;
+  background-repeat: no-repeat;
   color: black;
   text-align: center;
   display: inline-block;
@@ -91,7 +92,8 @@ input[type=checkbox]::before {
 }
 
 input[type=checkbox]:checked::before {
-  color: hotpink;
+  
+  background-image: url('/ui/favourite.png');
   
   text-shadow: -2px -2px black, 2px -2px black, -2px 2px black, 2px 2px black;
 }
@@ -112,7 +114,7 @@ bs-div .h1{
   background-color: #fff;
   height: 100%;
   width: 100%;
-  mask-image: url("/brawlername.svg");
+  mask-image: url("/ui/brawlername.svg");
   mask-repeat: no-repeat;
   border: 2px solid black;
   box-shadow: 0px 10px 0px black;
@@ -182,7 +184,7 @@ bs-div .powerlevel>label{
   align-items: center;
   justify-content: center;
   aspect-ratio: 1/1;
-  background-image: url('/powercircle.PNG');
+  background-image: url('/ui/powercircle.PNG');
   background-size: 100% 100%;
   border-radius: 100%;
   scale: 1.3;
@@ -210,7 +212,12 @@ bs-div .others .cell{
 }
 bs-div .others .cell>div{
   grid-row: span 2;
+  aspect-ratio: 1 / 1;
+  padding: 0 3px;
   box-shadow: -4px 4px 0 black;
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
 bs-div .others .cell>label{
   font-size: 0.75em;

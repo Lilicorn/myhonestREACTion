@@ -37,7 +37,7 @@ export default function BrawlerScreen() {
   if (!chosenbrawler) { // igen ez kotelezo!! enelkul errort dob!!
     return (
       <div>
-        <img src="/loading.svg"></img>
+        <img src="/ui/loading.svg"></img>
       </div>
     );
   }
@@ -58,7 +58,7 @@ export default function BrawlerScreen() {
       <img src={`/fullbodies/${chosenbrawler.Name}_Skin-Default.webp`}></img>
 
       <aside className="aside">
-        <img src="/abilities.PNG" height="100"></img>
+        <img src="/ui/abilities.PNG" height="100"></img>
         <div className="stats">
           <section className="powerlevel">
             <label>{level}</label>
@@ -77,26 +77,26 @@ export default function BrawlerScreen() {
           <section className="others">
             <div className="cell">
               <div style={{ backgroundColor: "green" }}>
-                <img src="#"></img>
+                <img src="/ui/icon_health.png"></img>
               </div>
               <label style={{ color: "lightgreen" }}>Health</label>
               <p>{chosenbrawler.Health + chosenbrawler.Health * (level - 1) / 10}</p>
             </div>
             <div className="cell">
               <div style={{ backgroundColor: "red" }}>
-                <img src="#"></img>
+                <img src="/ui/icon_damage.png"></img>
               </div>
               <label style={{ color: "pink" }}>Damage</label>
               <p>{`${chosenbrawler.Damage.times} ${chosenbrawler.Damage.raw + chosenbrawler.Damage.raw * (level - 1) / 10}`}</p>
             </div>
             <div className="cell">
               <div style={{ backgroundColor: "gold" }}>
-                <img src="#"></img>
+                <img src="/ui/icon_speed.png"></img>
               </div>
               <label style={{ color: "lightyellow" }}>Speed</label>
               <p>{chosenbrawler.Speed}
               <LevelSlider
-                minLevel="550"
+                minLevel="600"
                 maxLevel="855"
                 value={chosenbrawler.Speed}
                 readOnly
@@ -105,7 +105,7 @@ export default function BrawlerScreen() {
             </div>
             <div className="cell">
               <div style={{ backgroundColor: "#1ab1ff" }}>
-                <img src="#"></img>
+                <img src="/ui/icon_popularity.png"></img>
               </div>
               <label style={{ color: "lightblue" }}>Popularity</label>
               <p>{chosenbrawler.Popularity}
