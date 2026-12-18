@@ -55,7 +55,9 @@ export default function BrawlerScreen() {
         <p>{chosenbrawler.Description}</p>
       </aside>
 
+
       <img src={`/fullbodies/${chosenbrawler.Name}_Skin-Default.webp`}></img>
+
 
       <aside className="aside">
         <img src="/ui/abilities.PNG" height="100"></img>

@@ -27,6 +27,7 @@ function App() {
 
   return (
     <>
+    <h1 style={{margin: " 20px 30px"}}>brawlers added: {brawlerlist.length} / 111</h1>
     <main>
       {
         brawlerlist.map(b => (
