@@ -111,17 +111,23 @@ bs-div {
 
 bs-div .h1{
   transform: rotate(-2deg);
-  background-color: #fff;
-  height: 100%;
-  width: 100%;
-  mask-image: url("/ui/brawlername.svg");
-  mask-repeat: no-repeat;
-  border: 2px solid black;
-  box-shadow: 0px 10px 0px black;
-  padding: 10px 20px;
+ 
+  position: relative;
+ 
   text-transform: uppercase;
 }
-
+bs-div .h1 *:not(svg){
+  position: absolute;
+  
+}
+bs-div .h1 h1{
+  top: 10px;
+  left: 40px;
+}
+bs-div .h1 p{
+  bottom: 17px;
+  left: 40px;
+}
 
 bs-div>img {
   height: 40vh;

@@ -47,8 +47,13 @@ export default function BrawlerScreen() {
       <NavLink className="back-button" to="/"> &lt; </NavLink>
 
       <aside className="description">
-        <div className="h1" style={{ backgroundColor: `${chosenbrawler.Rarity}` }}>
+        <div className="h1" >
 
+          <svg width="270" height="80" viewBox="0 0 280 80" xmlns="http://www.w3.org/2000/svg">
+            <polygon points="0,0 270,0 215,75 0,75" fill={`${chosenbrawler.Rarity}`} stroke="black" stroke-width="2" stroke-linejoin="round" />
+            <line x1="215" y1="80" x2="0" y2="80" stroke="#000000" stroke-width="10" stroke-linecap="butt" />
+
+          </svg>
           <h1>{chosenbrawler.Name}</h1>
           <p>{chosenbrawler.Class}</p>
         </div>
@@ -97,13 +102,13 @@ export default function BrawlerScreen() {
               </div>
               <label style={{ color: "lightyellow" }}>Speed</label>
               <p>{chosenbrawler.Speed}
-              <LevelSlider
-                minLevel="600"
-                maxLevel="855"
-                value={chosenbrawler.Speed}
-                readOnly
-                color="gold"
-              /></p>
+                <LevelSlider
+                  minLevel="600"
+                  maxLevel="855"
+                  value={chosenbrawler.Speed}
+                  readOnly
+                  color="gold"
+                /></p>
             </div>
             <div className="cell">
               <div style={{ backgroundColor: "#1ab1ff" }}>
@@ -111,13 +116,13 @@ export default function BrawlerScreen() {
               </div>
               <label style={{ color: "lightblue" }}>Popularity</label>
               <p>{chosenbrawler.Popularity}
-              <LevelSlider
-                minLevel="0"
-                maxLevel="100"
-                value={chosenbrawler.Popularity}
-                readOnly
-                color="#1ab1ff"
-              /></p>
+                <LevelSlider
+                  minLevel="0"
+                  maxLevel="100"
+                  value={chosenbrawler.Popularity}
+                  readOnly
+                  color="#1ab1ff"
+                /></p>
             </div>
           </section>
 
