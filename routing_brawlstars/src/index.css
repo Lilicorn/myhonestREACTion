@@ -1,8 +1,8 @@
 @font-face {
   font-family: "Lilita One";
   src:
-    local("Lilita One"),
-    url("/lilitaone-regular-webfont.ttf") format("ttf")
+    url("/lilitaone-regular-webfont.ttf") format("ttf");
+    font-weight: 400;
 }
 
 * {
@@ -13,9 +13,8 @@
 
 #root {
   background-image: url('https://i.ibb.co/wZx5yKjT/ezgif-5f6768c046943303.gif');
-  background-size: 100% 100%;
-  background-repeat: no-repeat;
-  height: 80vh;
+  background-size: contain !important;
+  
   width: 99%;
   overflow-y: scroll;
   overflow-x: hidden;

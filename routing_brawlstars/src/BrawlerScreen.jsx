@@ -43,6 +43,7 @@ export default function BrawlerScreen() {
   }
 
   return (
+    
     <bs-div>
       <NavLink className="back-button" to="/"> &lt; </NavLink>
 
