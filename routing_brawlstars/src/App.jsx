@@ -39,7 +39,9 @@ function App() {
   return (
     <>
       <aside style={{ margin: " 20px 30px" }}>
-        <h1 style={{ display: "inline-block" }}>brawlers added: {brawlerlist.length} / 111</h1>
+        <NavLink className="back-button" to="/"> &lt; </NavLink>
+
+        <h1 style={{ display: "inline-block" }}>BRAWLERS <span style={{color: "lightblue"}}>{brawlerlist.length} / 111</span></h1>
         <div>
         <FontAwesomeIcon className='searchicon' icon="fa-solid fa-magnifying-glass" />
         <input
