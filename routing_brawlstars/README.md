@@ -86,9 +86,9 @@ A projektem a Brawl Stars nevű mobiljáték karaktereinek egy részét listázz
 Elégedett vagyok a munkámmal, mert pontosan ez volt a célom. Ugyanakkor rejlik még továbbfejlesztési lehetőség ebben a programban, de az az adatszerkezet újraírását is követelné.
 
 ## Források
-[Brawl Stars Fankit](https://fankit.supercell.com/d/YvtsWV4pUQVm) - Favourite ikon, adatok ikonjai
-[Brawl Stars Fandom Wiki](https://brawlstars.fandom.com/wiki/Brawl_Stars_Wiki) - Brawler adatok
-Saját képernyőképek - bar.PNG, abilities.PNG, powercircle.PNG, dokumentáció képei
-[React Router Official Documentation](https://reactrouter.com/start/declarative/installation)
-[Range Input CSS inspiráció](https://codepen.io/ibaslogic/pen/KKBLMxy)
+- [Brawl Stars Fankit](https://fankit.supercell.com/d/YvtsWV4pUQVm) - Favourite ikon, adatok ikonjai
+- [Brawl Stars Fandom Wiki](https://brawlstars.fandom.com/wiki/Brawl_Stars_Wiki) - Brawler adatok
+- Saját képernyőképek - bar.PNG, abilities.PNG, powercircle.PNG, dokumentáció képei
+- [React Router Official Documentation](https://reactrouter.com/start/declarative/installation)
+- [Range Input CSS inspiráció](https://codepen.io/ibaslogic/pen/KKBLMxy)
 
