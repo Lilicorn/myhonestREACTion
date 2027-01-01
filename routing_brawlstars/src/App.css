@@ -1,12 +1,19 @@
-:root{
-  --grey: #353c52;
+
+main {
+  display: flex;
+  flex-flow: row wrap;
+  width: 100%;
+  justify-content: center;
+  margin: 50px 10px;
 }
 
-aside{
+
+
+#root>aside{
   display: flex;
   justify-content: space-between;
 }
-aside>div{
+#root>aside>div{
   position: relative;
 }
 input[type="search"]{
@@ -24,6 +31,8 @@ input[type="search"]{
   bottom: 45%;
   left: 7px;
 }
+
+
 
 
 icon-main {
@@ -302,13 +311,28 @@ bs-div button{
   bs-div{
     display: flex;
     flex-flow: column nowrap;
-    align-self: flex-start;
     align-items: unset;
   }
   bs-div .description{
      display: flex;
     flex-flow: column nowrap;
-  
+  }
+
+  bs-div .uselessbuttons{
+    max-width: none;
+    align-self: unset; /* valamiert enelkul a FAVOURITE GOMB NEM VOlT KOZEPEN*/
+  }
+
+  #root>aside{
+    flex-flow: column nowrap;
+    gap: 20px;
+    align-items: center;
+  }
+  .searchicon{
+  bottom: 25%;
+  }
+  #root>aside>a{
+    align-self: flex-start;
   }
   
 }

@@ -20,7 +20,7 @@ export default function LevelSlider({
       min={min}
       max={max}
       value={level}
-      onChange={event => onValueChange?.(Number(event.target.value))}
+      onChange={event => onValueChange?.(event.target.value)}
       disabled={readOnly}
       style={{
         "--range-progress": `${progress}%`,

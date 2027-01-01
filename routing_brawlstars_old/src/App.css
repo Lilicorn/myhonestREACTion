@@ -1,0 +1,16 @@
+
+.icon-main{
+    background-color: blues;
+  display: grid;
+  grid-template-columns: 5fr 1fr;
+  border: 1px solid #000000;
+  height: 180px;
+  width: 300px;
+}
+
+.icon{
+    background-color: hotpink;
+    background-image: url('https://static.wikia.nocookie.net/brawlstars/images/a/ad/Buster_Portrait.png/revision/latest/scale-to-width-down/120?cb=20221115022439');
+background-size: contain;
+}
+

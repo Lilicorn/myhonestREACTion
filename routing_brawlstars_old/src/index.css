@@ -1,0 +1,7 @@
+*{
+  font-family: 'Comic Sans MS', sans-serif;
+}
+main{
+  display: flex;
+  flex-flow: row wrap;
+}

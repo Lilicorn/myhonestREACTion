@@ -4,6 +4,9 @@
     url("/lilitaone-regular-webfont.ttf") format("ttf");
     font-weight: 400;
 }
+:root{
+  --grey: #353c52;
+}
 
 * {
   font-family: 'Lilita One', sans-serif;
@@ -23,13 +26,7 @@
   padding-bottom: 50px;
 }
 
-main {
-  display: flex;
-  flex-flow: row wrap;
-  width: 100%;
-  justify-content: center;
-  margin: 50px 10px;
-}
+
 
 a,
 a:hover,
@@ -52,9 +49,3 @@ h1 {
   padding: 0;
 }
 
-@media (max-width:825px) {
-  #root {
-    height: max-content;
-    overflow: visible;
-  }
-}
