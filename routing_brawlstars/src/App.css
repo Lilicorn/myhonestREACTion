@@ -1,3 +1,30 @@
+:root{
+  --grey: #353c52;
+}
+
+aside{
+  display: flex;
+  justify-content: space-between;
+}
+aside>div{
+  position: relative;
+}
+input[type="search"]{
+  background-color: var(--grey);
+  color: white;
+  border: 5px solid black;
+  border-radius: 5px;
+  border-left-width: 30px;
+  position: relative;
+}
+.searchicon{
+  z-index: 2;
+  color: rgb(255, 255, 255);
+  position: absolute;
+  bottom: 45%;
+  left: 7px;
+}
+
 
 icon-main {
   background-color: blues;
@@ -54,7 +81,7 @@ icon-main>img {
 .back-button,
 input[type="checkbox"] {
   display: flex;
-  background-color: grey;
+  background-color: var(--grey);
   height: 40px;
   width: 50px;
   align-items: center;
@@ -72,7 +99,7 @@ input[type="checkbox"] {
 input[type="checkbox"] {
   grid-column: span 2;
   appearance: none;
-  background-color: grey;
+  background-color: var(--grey);
   margin: 0;
 }
 

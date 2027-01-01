@@ -2,11 +2,17 @@ import './App.css'
 import { NavLink } from "react-router";
 import { useEffect, useState } from 'react';
 import Icon from './icon'
+import { FontAwesomeIcon } from '@fortawesome/react-fontawesome'
+import { library } from '@fortawesome/fontawesome-svg-core'
 
+/* import all the icons in Free Solid, Free Regular, and Brands styles */
+import { fas } from '@fortawesome/free-solid-svg-icons'
+library.add(fas)
 
 function App() {
-  
+
   const [brawlerlist, setData] = useState([])
+  const [searchquery, setSearch] = useState('')
 
   useEffect(
     () => {
@@ -25,19 +31,36 @@ function App() {
     []
   )
 
+  useEffect(
+    () => { },
+    [searchquery]
+  )
+
   return (
     <>
-    <h1 style={{margin: " 20px 30px"}}>brawlers added: {brawlerlist.length} / 111</h1>
-    <main>
-      {
-        brawlerlist.map(b => (
-        <NavLink key={b.ID} state={{brawler : b}} to={`brawler/${b.ID}`}>
-      <Icon key = {b.ID} brawler = {b}/>
-      </NavLink>
-      ))
-      }
-      
-    </main>
+      <aside style={{ margin: " 20px 30px" }}>
+        <h1 style={{ display: "inline-block" }}>brawlers added: {brawlerlist.length} / 111</h1>
+        <div>
+        <FontAwesomeIcon className='searchicon' icon="fa-solid fa-magnifying-glass" />
+        <input
+          type='search'
+          value={searchquery}
+          placeholder='SEARCH'
+          onInput={event => setSearch(event.target.value)}
+          /></div>
+      </aside>
+      <main>
+        {
+          brawlerlist
+            .filter(b => b.Name.toLowerCase().includes(searchquery.toLowerCase()))
+            .map(b => (
+              <NavLink key={b.ID} state={{ brawler: b }} to={`brawler/${b.ID}`}>
+                <Icon key={b.ID} brawler={b} />
+              </NavLink>
+            ))
+        }
+
+      </main>
     </>
   )
 }
